@@ -1,6 +1,14 @@
 # Boxy Bot UPPE
 
+<p align="center">
+  <img src="boxy-bot-assets/logo-boxy-bot-uppe.jpg" alt="Logo de Boxy Bot UPPE" width="220">
+</p>
+
+<p align="center">
+
 **Club de Robótica de la Universidad Politécnica de Pénjamo**
+
+</p>
 
 Boxy Bot UPPE es un espacio universitario dedicado al aprendizaje práctico, la colaboración y el desarrollo de proyectos relacionados con la robótica y la tecnología.
 
@@ -33,6 +41,21 @@ El club cuenta con un taller de robótica orientado al aprendizaje práctico. Du
 Ángel Escamilla y Emmanuel Herrera obtuvieron el **2.º lugar en la categoría Minisumo RC Profesional**, durante la competencia realizada en el Instituto Tecnológico Superior de Irapuato (ITESI).
 
 Estos resultados reflejan la dedicación, el trabajo en equipo y la pasión por la robótica de nuestros integrantes.
+
+## Galería
+
+### Nuestro taller
+
+<p align="center">
+  <img src="boxy-bot-assets/taller-robotica.jpg" alt="Integrantes del taller de robótica Boxy Bot UPPE" width="700">
+</p>
+
+### Competencias
+
+<p align="center">
+  <img src="boxy-bot-assets/segundo-lugar-olimpiada.jpg" alt="Segundo lugar en la Olimpiada Latinoamericana de Ciencia y Tecnología" width="48%">
+  <img src="boxy-bot-assets/segundo-lugar-itesi.jpg" alt="Segundo lugar en la competencia de robótica del ITESI" width="48%">
+</p>
 
 ## Proyectos
 
