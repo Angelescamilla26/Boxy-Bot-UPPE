@@ -18,13 +18,29 @@ Nuestro propósito es impulsar las habilidades técnicas y creativas de sus inte
 
 El club cuenta con un taller de robótica orientado al aprendizaje práctico. Durante las sesiones, los participantes fortalecen sus conocimientos y aplican conceptos de electrónica, programación y sistemas robóticos.
 
+## Competencias y reconocimientos
+
+### Olimpiada Latinoamericana de Ciencia y Tecnología
+
+**28 de mayo — Guanajuato, Guanajuato**
+
+Ángel Escamilla y Emmanuel Herrera obtuvieron el **2.º lugar en la categoría Minisumo RC Amateur**, representando al equipo en la Olimpiada Latinoamericana de Ciencia y Tecnología.
+
+### Competencia de robótica en el ITESI
+
+**14 de octubre — Irapuato, Guanajuato**
+
+Ángel Escamilla y Emmanuel Herrera obtuvieron el **2.º lugar en la categoría Minisumo RC Profesional**, durante la competencia realizada en el Instituto Tecnológico Superior de Irapuato (ITESI).
+
+Estos resultados reflejan la dedicación, el trabajo en equipo y la pasión por la robótica de nuestros integrantes.
+
 ## Proyectos
 
 En esta sección documentaremos los proyectos desarrollados por los integrantes de Boxy Bot UPPE, incluyendo sus objetivos, proceso de construcción, componentes y resultados.
 
-## Competencias y actividades
+## Actividades del taller
 
-Aquí compartiremos nuestra participación en competencias, exhibiciones, demostraciones y actividades académicas relacionadas con la robótica.
+El taller reúne a estudiantes interesados en aprender, experimentar y construir soluciones tecnológicas mediante actividades prácticas y colaborativas.
 
 ## Comunidad
 
